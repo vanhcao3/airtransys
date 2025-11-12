@@ -1,0 +1,37 @@
+{
+    "source": "c0088490-d4c9-4e35-93e6-59234c1ac20c",
+    "dest": "string",
+    "order_status": 1,
+    "drone_id": "string",
+    "gcs_id": "string",
+    "segments": [
+        {
+            "segment_index": 1,
+            "source": "c0088490-d4c9-4e35-93e6-59234c1ac20c",
+            "dest": "f7de2f41-6eaa-462c-9a87-3acd64d545c5",
+            "flight_lane_id": "string",
+            "segment_status": 1,
+            "segment_type": 1,
+            "drone_id": "1"
+        },
+        {
+            "segment_index": 2,
+            "source": "f7de2f41-6eaa-462c-9a87-3acd64d545c5",
+            "dest": "string",
+            "flight_lane_id": "string",
+            "segment_status": 1,
+            "segment_type": 1,
+            "drone_id": "2"
+        }
+    ],
+    "user_create_id": "hunglq",
+    "weight": 3,
+    "size": 5,
+    "time_window": {
+        "start_time": 0,
+        "end_time": 0
+    },
+    "created_by": "hunglq",
+    "updated_by": "string",
+    "priority": 1
+}

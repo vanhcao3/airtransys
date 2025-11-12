@@ -1,0 +1,29 @@
+.order-wrapper {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px; 
+
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: rgb(34, 34, 34);
+
+    width: 350px;
+    .order-field {
+        display: flex;
+        flex-direction: row; 
+        gap: 10px; 
+    
+        width: 300px;
+    
+        .order-label {
+            width: 40%; 
+    
+        }
+    
+        .order-value {
+            width: 60%;
+            font-weight: bold;
+        }
+    }
+}
